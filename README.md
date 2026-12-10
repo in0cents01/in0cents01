@@ -1,21 +1,4 @@
-# Hi, I'm in0cents01 👋
 
-I build things close to the metal and close to the editor. Most of my work is
-C/C++ and Python: data structures and algorithms, sensor-data analysis, and the
-occasional machine-learning experiment. The rest is tooling — Neovim, zsh, tmux
-and Vim configs I actually use every day on Linux.
-
----
-
-## What I'm working on
-
-| Project | What it does | Stack |
-| :-- | :-- | :-- |
-| [**stistic-analysis**](https://github.com/in0cents01/stistic-analysis) | FarmOS Weekly Komport Farm — turns raw sensor CSV (temperature, humidity, pump activity, uptime gaps) into weekly JSON reports | Python, pandas |
-| [**music_recommendation_use_svd-**](https://github.com/in0cents01/music_recommendation_use_svd-) | Content-based music recommender: SVD dimensionality reduction over Spotify audio features, then similarity search | Python, NumPy |
-| [**.dsa**](https://github.com/in0cents01/.dsa) | Data structures & algorithms in C/C++ — my working notes while studying | C, C++ |
-| [**portfolio**](https://github.com/in0cents01/portfolio) | Personal site, designed in Figma Make | React, Vite, Tailwind v4 |
-| [**.dots**](https://github.com/in0cents01/.dots) | Live portfolio test, served with GitHub Pages → [in0cents01.github.io/.dots](https://in0cents01.github.io/.dots/) | HTML, CSS |
 
 ## Editor & environment
 
@@ -57,18 +40,3 @@ Shell/HTML  0.5%
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
-
-## Background
-
-- Learning data structures and algorithms from
-  [Neso Academy](https://www.youtube.com/@nesoacademy) — the notes live in
-  [.dsa](https://github.com/in0cents01/.dsa)
-- Comfortable on Ubuntu Linux, both as a daily driver and as the deploy target
-  for the Python and Node projects above
-- Interested in linear algebra applications — the SVD recommender started as a
-  course assignment and turned into a working tool
-
----
-
-<sub>Everything here is public: source, configs and reports. Open an issue on any
-repository if you want to talk about it.</sub>
