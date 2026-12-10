@@ -15,7 +15,7 @@ and Vim configs I actually use every day on Linux.
 | [**music_recommendation_use_svd-**](https://github.com/in0cents01/music_recommendation_use_svd-) | Content-based music recommender: SVD dimensionality reduction over Spotify audio features, then similarity search | Python, NumPy |
 | [**.dsa**](https://github.com/in0cents01/.dsa) | Data structures & algorithms in C/C++ — my working notes while studying | C, C++ |
 | [**portfolio**](https://github.com/in0cents01/portfolio) | Personal site, designed in Figma Make | React, Vite, Tailwind v4 |
-| [**.dots**](https://in0cents01.github.io/.dots/) | Live portfolio test → [in0cents01.github.io/.dots](https://in0cents01.github.io/.dots/) | HTML, CSS |
+| [**.dots**](https://github.com/in0cents01/.dots) | Live portfolio test, served with GitHub Pages → [in0cents01.github.io/.dots](https://in0cents01.github.io/.dots/) | HTML, CSS |
 
 ## Editor & environment
 
