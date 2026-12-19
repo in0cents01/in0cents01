@@ -2,8 +2,6 @@
 ```
 ## Languages
 
-Measured across my public repositories:
-
 ```text
 C++        32.4%  ████████████████
 Python     27.7%  ██████████████
